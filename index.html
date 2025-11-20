@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Spectrum lineyes</title>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <main style="padding:18px;max-width:900px;margin:18px auto;text-align:center">
+            <h1 style="margin-bottom:12px">Colors</h1>
+            <input type="radio" name="line-theme" id="theme-default" checked class="visually-hidden">
+            <input type="radio" name="line-theme" id="theme-ocean" class="visually-hidden">
+            <input type="radio" name="line-theme" id="theme-sunset" class="visually-hidden">
+            <input type="radio" name="line-theme" id="theme-mono" class="visually-hidden">
+
+            <div class="line-controls">
+                <label class="theme-label" for="theme-default"><span>Pink → Purple</span></label>
+                <label class="theme-label" for="theme-ocean"><span>Blue → Teal</span></label>
+                <label class="theme-label" for="theme-sunset"><span>Orange → Red</span></label>
+                <label class="theme-label" for="theme-mono"><span>Gray → Black</span></label>
+            </div>
+
+            <div class="line-container">
+                <div class="animated-line"></div>
+            </div>
+
+        </main>
+        <script src="js/line.js"></script>
+    </body>
+</html>
